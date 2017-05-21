@@ -62,22 +62,5 @@ first exercise.
 
 ## Working on the Exercises
 
-After we complete an exercise and discuss it, we'll be pulling down a
-new branch to start all together with a clean slate for the next
-exercise. You may want to save the work you did on that exercise. You
-can do that easily since it's a Git repository with the first two
-steps of the
-[Git Dance](https://github.com/gdiminneapolis/falling-in-love-with-git/wiki/The-%22Git-Dance%22)
-(Add, Commit, Push) and then prepare for the next exercise:
-
-```bash
-# Control-C to stop the watcher
-git add --all # Add changes to the index
-git commit -m "My work on exercise 1" # commit the changes to the local repo
-# we're skipping the 3rd part of the dance, you won't push any changes
-#
-# Now check out the next exercise:
-git checkout -b ex.02 origin/ex.02
-# Restart the watcher
-npm start
-```
+After you've finished an exercise and are ready to move onto the next,
+follow the procedure in [Process for Working on Exercises](Process-For-Working-On-Exercises).
