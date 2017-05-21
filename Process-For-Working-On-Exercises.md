@@ -1,38 +1,37 @@
+# Working on the class exercises
+
+
 The process for working on the exercises is basically the same and
 goes like this:
 
-1. shut down the `watcher` (Control-C in the command line)
-1. save all your current work in your editor and close the files
-2. add all changes to the local repository
+1. shut down the `watcher` (Control-C in the command line) if it's
+   running
 
-        git add --all -v
+2. Check out the exercise to work on
 
-3. commit those changes to the repository
+        git checkout -b ex.01.start origin/ex.01.start
 
-        git commit -m 'end of exercise'
+   If you have *previously* checked out a branch, you don't need to
+   include the `-b` -- that is for creating a branch.
 
-4. push up the current branch
+3. Immediately create a working branch for yourself
 
-        git push -u origin HEAD
+        git checkout -b ex.01.working
 
-5. fetch the current state of the remote repository
+4. Push it to your remote repository
 
-        git fetch
+        git push -u origin ex.01.working
 
-5. check out the next exercise from the remote, substituting the
-   exercise number for `NN` in the command. (e.g. "03" for exercise 3)
-
-        git checkout -b ex.NN.start origin/ex.NN.start
-
-6. checkout a new local branch to work in, saving the state of the
-   start of the exercise
-
-        git checkout -b ex.NN.work
-
-   Now you can safely work on the exercise without changing your starting
-   point. If at any point you want to start over, you can abandon this
-   work branch, checkout the start branch and create a new work branch.
-
-7. start up the watcher again
+5. Start up the watcher
 
         npm start
+
+6. Work on the exercise. If you feel like it, you can do intermediate
+   commits when you like what you have.
+
+7. After completing the exercises, save all your work, and update your
+   repository:
+
+        git add --all -v
+        git commit -m 'end of exercise'
+        git push -u origin HEAD
